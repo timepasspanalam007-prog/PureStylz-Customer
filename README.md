@@ -1,2 +1,2 @@
-# PureStylz-Customer
+# Customer
 customer website
